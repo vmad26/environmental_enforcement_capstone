@@ -35,7 +35,8 @@ Centers for Disease Control and Prevention and Agency for Toxic Substances Disea
 > Old versions or otherwise unused information
 >
 ## How to Run the Code (in progress)
-All scripts are written in R using Google Colab notebooks. These scripts run in chronological order. Individual folder READMEs contain additional information on processing and analysis steps <br>
+All scripts are written in R using Google Colab notebooks. These scripts run in chronological order. Individual folder READMEs may contain additional information on processing and analysis steps. <br>
+> to do: create mounting script so do not need to repeat in every script <br>
 >`03_processing_scripts/facility_data_processing.ipynb`<br>
 >`03_processing_scripts/naics_codes_processing.ipynb` <br>
 >`03_processsing_scripts/facility_inspection_processing.ipynb` <br>
