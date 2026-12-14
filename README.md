@@ -11,15 +11,17 @@ The frequency and intensity of environmental inspections, violations, and enforc
 -	If formal enforcement occurs, are penalties lower in communities with high EJIs?
   
 ## Data Sources
-Primary sources of data information, with descriptions on how to access. <br> 
->
-1. Environmental Compliance History Online datasets, downloaded from the EPA's [CAA ECHO dashboard](https://echo.epa.gov/trends/comparative-maps-dashboards/state-air-dashboard?view=dash). Accessed 11/15/2026. <br>
-`facility_data_raw` From ECHO dashboard -> Facilities dropdown menu -> Details -> Download <br>
-`inspection_history_raw` From ECHO dashboard -> Compliance Monitoring Activities dropdown menu -> Details -> Download <br>
-2. Facility Registry Service, EPA's State Combined CSV Download Files [webpage](https://www.epa.gov/frs/geospatial-data-download-service) Accessed 12/14/2026. <br>  
-`facility_naics_codes_raw` From webpage, download zip file -> "A combined National Zip file of 732 MB is available [here](https://ordsext.epa.gov/FLA/www3/state_files/national_combined.zip)" -> NATIONAL_NAICS_FILE.CSV <br>
-3. Centers for Disease Control and Prevention and Agency for Toxic Substances Disease Registry. [2024 Environmental Justice Index](https://atsdr.cdc.gov/place-health/php/eji/eji-data-download.html). Accessed 11/15/2026. <br>
-`EJI_data_raw` Data Download -> CSV File -> Go <br>
+Primary data sources, with descriptions of how they were accessed:
+
+1. **Environmental Compliance History Online (ECHO) datasets**, downloaded from EPA’s [CAA ECHO dashboard](https://echo.epa.gov/trends/comparative-maps-dashboards/state-air-dashboard?view=dash). Accessed 11/15/2026.  
+   - `facility_data_raw`: downloaded from the ECHO dashboard via **Facilities** → **Details** → **Download**  
+   - `inspection_history_raw`: downloaded from the ECHO dashboard via **Compliance Monitoring Activities** → **Details** → **Download**  
+
+2. **Facility Registry Service (FRS), EPA State Combined CSV Download Files** [webpage](https://www.epa.gov/frs/geospatial-data-download-service). Accessed 12/14/2026.  
+   - `facility_naics_codes_raw`: downloaded from the webpage by selecting the national combined ZIP file ([link](https://ordsext.epa.gov/FLA/www3/state_files/national_combined.zip)) and extracting `NATIONAL_NAICS_FILE.CSV`  
+
+3. **Centers for Disease Control and Prevention / Agency for Toxic Substances and Disease Registry**, [2024 Environmental Justice Index](https://atsdr.cdc.gov/place-health/php/eji/eji-data-download.html). Accessed 11/15/2026.  
+   - `EJI_data_raw`: downloaded from **Data Download** → **CSV File** → **Go**
 
 ### File Organization
 >`01_raw_data/` Original EPA and CDC data, described above. <br>
