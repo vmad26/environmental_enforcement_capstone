@@ -11,12 +11,13 @@ The frequency and intensity of environmental inspections, violations, and enforc
 -	If formal enforcement occurs, are penalties lower in communities with high EJIs?
 ## Data Sources
 Environmental Compliance History Online datasets, downloaded from the EPA's [CAA ECHO dashboard](https://echo.epa.gov/trends/comparative-maps-dashboards/state-air-dashboard?view=dash). Accessed 11/15/2026. <br>
-Air Emissions/IGD: EF_ICIS_AIR, Resource 1, downloaded from [data.gov](https://catalog.data.gov/dataset/air-emissions-igd-ef_icis_air). Accessed 12/14/2026 <br>  
 >
 > `facility_data_raw`<br>
 > `inspection_history_raw`<br>
+>
+Air Emissions/IGD: EF_ICIS_AIR, Resource 1, downloaded from [data.gov](https://catalog.data.gov/dataset/air-emissions-igd-ef_icis_air). Accessed 12/14/2026 <br>  
 > `facility_naics_codes_raw` <br>
-
+>
 Centers for Disease Control and Prevention and Agency for Toxic Substances Disease Registry. [2024 Environmental Justice Index](https://atsdr.cdc.gov/place-health/php/eji/eji-data-download.html). Accessed 11/15/2026. <br>
 > 
 > `placeholder`
