@@ -13,14 +13,14 @@ The frequency and intensity of environmental inspections, violations, and enforc
 ## Data Sources
 Primary data sources, with descriptions of how they were accessed:
 
-1. **Environmental Compliance History Online (ECHO) datasets**, downloaded from EPA’s [CAA ECHO dashboard](https://echo.epa.gov/trends/comparative-maps-dashboards/state-air-dashboard?view=dash). Accessed 11/15/2026.  
+1. Environmental Compliance History Online (ECHO) datasets, downloaded from [EPA’s CAA ECHO dashboard webpage](https://echo.epa.gov/trends/comparative-maps-dashboards/state-air-dashboard?view=dash). Accessed 11/15/2026.  
    - `facility_data_raw`: ECHO dashboard **Facilities** → **Details** → **Download**  
    - `inspection_history_raw`: ECHO dashboard via **Compliance Monitoring Activities** → **Details** → **Download**  
 
-2. **Facility Registry Service (FRS), EPA State Combined CSV Download Files** [webpage](https://www.epa.gov/frs/geospatial-data-download-service). Accessed 12/14/2026.  
+2. Facility Registry Service (FRS), [EPA State Combined CSV Download Files webpage](https://www.epa.gov/frs/geospatial-data-download-service). Accessed 12/14/2026.  
    - `facility_naics_codes_raw`: Webpage → select the national combined ZIP file ([link](https://ordsext.epa.gov/FLA/www3/state_files/national_combined.zip)) → NATIONAL_NAICS_FILE.CSV  
 
-3. **Centers for Disease Control and Prevention / Agency for Toxic Substances and Disease Registry**, [2024 Environmental Justice Index](https://atsdr.cdc.gov/place-health/php/eji/eji-data-download.html). Accessed 11/15/2026.  
+3. Centers for Disease Control and Prevention / Agency for Toxic Substances and Disease Registry, [2024 Environmental Justice Index](https://atsdr.cdc.gov/place-health/php/eji/eji-data-download.html). Accessed 11/15/2026.  
    - `EJI_data_raw`: downloaded from **Data Download** → **CSV File** → **Go**
 
 ### File Organization
