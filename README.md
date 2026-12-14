@@ -15,8 +15,8 @@ Environmental Compliance History Online datasets, downloaded from the EPA's [CAA
 > `facility_data_raw` From ECHO dashboard -> Facilities dropdown menu -> Details -> Download <br>
 > `inspection_history_raw` From ECHO dashboard -> Compliance Monitoring Activities dropdown menu -> Details -> Download <br>
 >
-Facility Registry Service, EPA's State Combined CSV Download Files [webpage],(https://www.epa.gov/frs/geospatial-data-download-service) Accessed 12/14/2026. <br>  
-> `facility_naics_codes_raw` Download zip file -> "A combined National Zip file of 732 MB is available [here](https://ordsext.epa.gov/FLA/www3/state_files/national_combined.zip)" -> NATIONAL_NAICS_FILE.CSV
+Facility Registry Service, EPA's State Combined CSV Download Files [webpage](https://www.epa.gov/frs/geospatial-data-download-service) Accessed 12/14/2026. <br>  
+> `facility_naics_codes_raw` Download zip file from webpage -> "A combined National Zip file of 732 MB is available [here](https://ordsext.epa.gov/FLA/www3/state_files/national_combined.zip)" -> NATIONAL_NAICS_FILE.CSV
 >
 Centers for Disease Control and Prevention and Agency for Toxic Substances Disease Registry. [2024 Environmental Justice Index](https://atsdr.cdc.gov/place-health/php/eji/eji-data-download.html). Accessed 11/15/2026. <br>
 > 
