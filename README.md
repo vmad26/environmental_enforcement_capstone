@@ -22,13 +22,10 @@ Centers for Disease Control and Prevention and Agency for Toxic Substances Disea
 > 
 > `EJI_data_raw`
 ### File Organization
->`01_raw_data/` Original EPA and CDC data <br>
-> facilty_data_raw
-> inspection_history_raw
-> facility_naics_codes_raw
-> EJI_download_raw
->`02_processed_data/` 
-> Processed and transformed datasets <br>
+>`01_raw_data/` Original EPA and CDC data, described above. <br>
+>`02_processed_data/` Processed and transformed datasets <br>
+> facility_data_processing.ipynb <br>
+> facility_inspection_processing.ipynb <br>
 >`03_processing_scripts/`
 > Data cleaning scripts for processed and transformed datasets <br>
 > `04_analysis_scripts/`
@@ -38,7 +35,7 @@ Centers for Disease Control and Prevention and Agency for Toxic Substances Disea
 > `06_archive/`
 > Old versions or otherwise unused information
 >
->### How to Run the Code (in progress)
+>## How to Run the Code (in progress)
 >All scripts are written in R using Google Colab notebooks. These scripts run in chronological order.
 >'03_processing_scripts/facility_data_pcoressing.ipynb'
 >'03_processing_scripts/naics_codes_processing.ipynb'
