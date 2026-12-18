@@ -49,7 +49,7 @@ All scripts are written in R using Google Colab notebooks. These scripts run in 
 > Adds industry codes and environmental justice scores to every facility in universe <br>
 >`04_analysis_scripts/a_universe_characteristics.ipynb` Creates summary visualizations of universe characteristics <br>
 
-### To do
+**To do**
 - [ ] create datasets of serious violations, formal enforcement, and penalties for universe
 - [ ] run summary statistics
 - [ ] decide appropriate statistical analysis + run analysis
