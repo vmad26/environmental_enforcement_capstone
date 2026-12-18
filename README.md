@@ -47,6 +47,6 @@ All scripts are written in R using Google Colab notebooks. These scripts run in 
 > Creates list of inspections at universe during evaluation timeframe <br>
 >`03_processsing_scripts/d_universe_details_processing.ipynb`
 > Adds industry codes and environmental justice scores to every facility in universe <br>
-> - `04_analysis_scripts/a_universe_characteristics.ipynb`Creates summary visualizations of universe characteristics <br>
+> - 04_analysis_scripts/a_universe_characteristics.ipynb - Creates summary visualizations of universe characteristics <br>
 
 TO DO: create datasets of serious violations, formal enforcement, and penalties for universe, run summary statistics, decide appropriate statistical analysis, run analysis, create visuals.
