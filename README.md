@@ -11,7 +11,7 @@ The frequency and intensity of environmental inspections, violations, and enforc
 -	If formal enforcement occurs, are penalties lower in communities with high EJIs?
   
 ## Data Sources
-Primary data sources, with descriptions of how they were accessed:
+Primary data sources, with access instructions:
 
 1. Environmental Protection Agency | Environmental Compliance History Online (ECHO) datasets, downloaded from [EPA’s CAA ECHO dashboard webpage](https://echo.epa.gov/trends/comparative-maps-dashboards/state-air-dashboard?view=dash). Accessed 11/15/2026.  
    - `facility_data_raw`: ECHO dashboard → **Facilities** → **Details** → **Download**  
@@ -40,11 +40,12 @@ Primary data sources, with descriptions of how they were accessed:
 ## How to Run the Code (in progress)
 All scripts are written in R using Google Colab notebooks. These scripts run in chronological order. Individual folder READMEs may contain additional information on processing and analysis steps. <br>
 >`03_processing_scripts/a_mount_&_directory_processing`
-> mounts google drive and sets working directory <br>
->`03_processing_scripts/b_naics_codes_processing.ipynb`
-> identifies universe of major source facilities active every year from 2017-2026 <br>
+> Mounts google drive and sets working directory <br>
+>`03_processing_scripts/b_universe_identification_processing.ipynb`
+> Identifies universe of CAA major source facilities active every year from 2017-2026 <br>
 >`03_processsing_scripts/c_facility_inspection_processing.ipynb`
-> creates list of full compliance evaluations at universe during evaluation timeframe <br>
+> Creates list of inspections at universe during evaluation timeframe <br>
 >`03_processsing_scripts/d_universe_details_processing.ipynb`
-> adds industry codes and environmental justice scores to every facility in universe <br>
-> TO DO: create datasets of serious violations, formal enforcement, and penalties for universe, decide appropriate statistical analysis, run analysis, create visuals
+> Adds industry codes and environmental justice scores to every facility in universe <br>
+>>`04_analysis_scripts/a_universe_characteristics.ipynb` Creates visualizations of universe characteristics <br>
+> TO DO: create datasets of serious violations, formal enforcement, and penalties for universe, run summary statistics, decide appropriate statistical analysis, run analysis, create visuals.
