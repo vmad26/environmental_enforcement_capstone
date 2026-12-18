@@ -24,13 +24,19 @@ Primary data sources, with descriptions of how they were accessed:
    - `EJI_data_raw`: Webpage → **Data Download** → **CSV File** → **Go**
 
 ### File Organization
->`01_raw_data/` Original EPA and CDC data, described above. <br>
+>`01_raw_data/`
+> Original EPA and CDC data, described above. <br>
 >`02_processed_data/`
 > Processed and transformed datasets <br>
+  - a_mount_&_directory_processing <br>
+  - b_universe_identification_processing <br>
+  - c_facility_inspection_processing <br>
+  - d_universe_details_processing <br>
 >`03_processing_scripts/`
 > Data cleaning scripts for processed and transformed datasets <br>
 > `04_analysis_scripts/`
 > Analysis scripts for generating final figures and results <br>
+  - a_universe_characteristics <br>
 > `05_outputs/`
 > Final figures and tables <br>
 > `06_archive/`
