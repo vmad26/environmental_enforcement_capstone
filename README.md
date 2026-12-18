@@ -37,16 +37,16 @@ Primary data sources, with access instructions:
 > `06_archive/`
 > Old versions or otherwise unused information
 >
-## How to Run the Code (in progress)
+## How to Run the Code
 All scripts are written in R using Google Colab notebooks. These scripts run in chronological order. Individual folder READMEs may contain additional information on processing and analysis steps. <br>
 >`03_processing_scripts/a_mount_&_directory_processing`
 > Mounts google drive and sets working directory <br>
 >`03_processing_scripts/b_universe_identification_processing.ipynb`
 > Identifies universe of CAA major source facilities active every year from 2017-2026 <br>
->`03_processsing_scripts/c_facility_inspection_processing.ipynb`
+>`03_processing_scripts/c_facility_inspection_processing.ipynb`
 > Creates list of inspections at universe during evaluation timeframe <br>
 >`03_processsing_scripts/d_universe_details_processing.ipynb`
 > Adds industry codes and environmental justice scores to every facility in universe <br>
-> - 04_analysis_scripts/a_universe_characteristics.ipynb - Creates summary visualizations of universe characteristics <br>
+>`04_analysis_scripts/a_universe_characteristics.ipynb' Creates summary visualizations of universe characteristics <br>
 
 TO DO: create datasets of serious violations, formal enforcement, and penalties for universe, run summary statistics, decide appropriate statistical analysis, run analysis, create visuals.
