@@ -28,15 +28,10 @@ Primary data sources, with descriptions of how they were accessed:
 > Original EPA and CDC data, described above. <br>
 >`02_processed_data/`
 > Processed and transformed datasets <br>
-  - a_mount_&_directory_processing <br>
-  - b_universe_identification_processing <br>
-  - c_facility_inspection_processing <br>
-  - d_universe_details_processing <br>
 >`03_processing_scripts/`
 > Data cleaning scripts for processed and transformed datasets <br>
-> `04_analysis_scripts/`
+>`04_analysis_scripts/`
 > Analysis scripts for generating final figures and results <br>
-  - a_universe_characteristics <br>
 > `05_outputs/`
 > Final figures and tables <br>
 > `06_archive/`
@@ -44,7 +39,12 @@ Primary data sources, with descriptions of how they were accessed:
 >
 ## How to Run the Code (in progress)
 All scripts are written in R using Google Colab notebooks. These scripts run in chronological order. Individual folder READMEs may contain additional information on processing and analysis steps. <br>
-> to do: create mounting script so do not need to repeat in every script <br>
->`03_processing_scripts/facility_data_processing.ipynb`<br>
->`03_processing_scripts/naics_codes_processing.ipynb` <br>
->`03_processsing_scripts/facility_inspection_processing.ipynb` <br>
+>`03_processing_scripts/a_mount_&_directory_processing`
+> mounts google drive and sets working directory <br>
+>`03_processing_scripts/b_naics_codes_processing.ipynb`
+> identifies universe of major source facilities active every year from 2017-2026 <br>
+>`03_processsing_scripts/c_facility_inspection_processing.ipynb`
+> creates list of full compliance evaluations at universe during evaluation timeframe <br>
+>`03_processsing_scripts/d_universe_details_processing.ipynb`
+> adds industry codes and environmental justice scores to every facility in universe <br>
+> TO DO: create datasets of serious violations, formal enforcement, and penalties for universe, decide appropriate statistical analysis, run analysis, create visuals
