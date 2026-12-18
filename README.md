@@ -50,7 +50,7 @@ All scripts are written in R using Google Colab notebooks. These scripts run in 
 >`04_analysis_scripts/a_universe_characteristics.ipynb` Creates summary visualizations of universe characteristics <br>
 
 **To do**
-- [ ] create datasets of serious violations, formal enforcement, and penalties for universe
-- [ ] run summary statistics
-- [ ] decide appropriate statistical analysis + run analysis
-- [ ] create visuals
+- [ ] Identify and clean datasets for serious violations, formal enforcement, and penalties for universe
+- [ ] Run summary statistics
+- [ ] Decide appropriate statistical analysis + run analysis
+- [ ] Create visuals
